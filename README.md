@@ -16,7 +16,7 @@ context-aware responses.
 ![Ollama](https://img.shields.io/badge/LLM-Ollama-black?logo=ollama)
 ![Llama](https://img.shields.io/badge/Model-Llama_3.2-purple)
 ![Docker](https://img.shields.io/badge/Deployment-Docker-blue?logo=docker)
-![License](https://img.shields.io/badge/License-MIT-green)
+
 
 ---
 
